@@ -1,0 +1,30 @@
+[tool.poetry]
+name = "garmin-agent"
+version = "0.1.0"
+description = "Conversational AI agent for Garmin fitness data analysis"
+authors = ["Alec"]
+readme = "README.md"
+packages = [{include = "ingestion"}, {include = "graph"}, {include = "agent"}, {include = "ui"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+langgraph = "^0.2"
+langchain-anthropic = "^0.3"
+langchain-core = "^0.3"
+anthropic = "^0.125"
+garminconnect = "^0.2"
+streamlit = "^1.41"
+pandas = "^2.3"
+numpy = "^2.0"
+python-dotenv = "^1.0"
+plotly = "^5.24"
+neo4j = "^5.27"
+mcp = "^2.3.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+pytest-asyncio = "^0.24"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
